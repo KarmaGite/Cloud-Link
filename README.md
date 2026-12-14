@@ -23,6 +23,7 @@ Meet Cloud Link an Android app for backup of photos to Microsoft OneDrive and lo
 - Adaptive app icon
 - Android Enterprise/MDM managed configuration
 - Tenant-ID and client-ID validation
+- Multi-Language Support
 
 The app has no separate Contacts or Photos screen. It starts with Entra sign-in and then shows only the Backup screen.
 
