@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cloud Link</string>
+    <string name="status_checking">جارٍ التحقق من تسجيل الدخول...</string>
+    <string name="status_signed_out">غير مسجل الدخول</string>
+    <string name="status_signed_in">تم تسجيل الدخول</string>
+    <string name="status_sync_started">بدأت المزامنة</string>
+    <string name="action_sign_in">تسجيل الدخول باستخدام Microsoft Entra</string>
+    <string name="action_sync_now">المزامنة الآن</string>
+    <string name="photo_backup">نسخ الصور احتياطيًا</string>
+    <string name="contact_backup">نسخ جهات الاتصال احتياطيًا</string>
+    <string name="syncing">جارٍ المزامنة...</string>
+    <string name="sync_success">اكتملت المزامنة بنجاح</string>
+    <string name="sync_error">انتهت المزامنة مع وجود أخطاء</string>
+    <string name="configuration_missing">يجب إعداد Tenant ID و Client ID بواسطة MDM</string>
+    <string name="signing_in">جارٍ تسجيل الدخول...</string>
+    <string name="sign_in_failed">فشل تسجيل الدخول</string>
+    <string name="unknown_error">خطأ غير معروف</string>
+    <string name="backup_title">النسخ الاحتياطي</string>
+</resources>

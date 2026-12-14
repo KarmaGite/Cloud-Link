@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cloud Link</string>
+    <string name="status_checking">Verifica dell\'accesso...</string>
+    <string name="status_signed_out">Accesso non effettuato</string>
+    <string name="status_signed_in">Accesso effettuato</string>
+    <string name="status_sync_started">Sincronizzazione avviata</string>
+    <string name="action_sign_in">Accedi con Microsoft Entra</string>
+    <string name="action_sync_now">Sincronizza ora</string>
+    <string name="photo_backup">Backup foto</string>
+    <string name="contact_backup">Backup contatti</string>
+    <string name="syncing">Sincronizzazione...</string>
+    <string name="sync_success">Sincronizzazione completata correttamente</string>
+    <string name="sync_error">La sincronizzazione è terminata con errori</string>
+    <string name="configuration_missing">Tenant ID e Client ID devono essere configurati tramite MDM</string>
+    <string name="signing_in">Accesso in corso...</string>
+    <string name="sign_in_failed">Accesso non riuscito</string>
+    <string name="unknown_error">Errore sconosciuto</string>
+    <string name="backup_title">Backup</string>
+</resources>

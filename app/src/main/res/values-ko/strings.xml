@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cloud Link</string>
+    <string name="status_checking">로그인 상태 확인 중...</string>
+    <string name="status_signed_out">로그인되지 않음</string>
+    <string name="status_signed_in">로그인됨</string>
+    <string name="status_sync_started">동기화 시작됨</string>
+    <string name="action_sign_in">Microsoft Entra로 로그인</string>
+    <string name="action_sync_now">지금 동기화</string>
+    <string name="photo_backup">사진 백업</string>
+    <string name="contact_backup">연락처 백업</string>
+    <string name="syncing">동기화 중...</string>
+    <string name="sync_success">동기화가 성공적으로 완료되었습니다</string>
+    <string name="sync_error">동기화 중 오류가 발생했습니다</string>
+    <string name="configuration_missing">Tenant ID와 Client ID는 MDM에서 설정해야 합니다</string>
+    <string name="signing_in">로그인 중...</string>
+    <string name="sign_in_failed">로그인 실패</string>
+    <string name="unknown_error">알 수 없는 오류</string>
+    <string name="backup_title">백업</string>
+</resources>

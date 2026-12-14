@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cloud Link</string>
+    <string name="status_checking">Comprobando el inicio de sesión...</string>
+    <string name="status_signed_out">No has iniciado sesión</string>
+    <string name="status_signed_in">Sesión iniciada</string>
+    <string name="status_sync_started">Sincronización iniciada</string>
+    <string name="action_sign_in">Iniciar sesión con Microsoft Entra</string>
+    <string name="action_sync_now">Sincronizar ahora</string>
+    <string name="photo_backup">Copia de seguridad de fotos</string>
+    <string name="contact_backup">Copia de seguridad de contactos</string>
+    <string name="syncing">Sincronizando...</string>
+    <string name="sync_success">Sincronización completada correctamente</string>
+    <string name="sync_error">La sincronización terminó con errores</string>
+    <string name="configuration_missing">Tenant ID y Client ID deben configurarse mediante MDM</string>
+    <string name="signing_in">Iniciando sesión...</string>
+    <string name="sign_in_failed">Error al iniciar sesión</string>
+    <string name="unknown_error">Error desconocido</string>
+    <string name="backup_title">Copia de seguridad</string>
+</resources>
