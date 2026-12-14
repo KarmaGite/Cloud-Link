@@ -58,8 +58,8 @@ The following Android managed configuration keys are supported:
 
 | Key | Type | Default | Purpose |
 |---|---|---|---|
-| `tenant_id` | string | empty | Brandlogic Entra tenant ID |
-| `client_id` | string | empty | Brandlogic app-registration client ID |
+| `tenant_id` | string | empty |  Entra tenant ID |
+| `client_id` | string | empty |  App-registration client ID |
 | `sync_interval_minutes` | integer | `15` | Minimum 15-minute worker interval |
 | `auto_upload_contacts` | boolean | `false` | Enable automatic contact backup |
 | `auto_upload_photos` | boolean | `false` | Enable automatic photo backup |
