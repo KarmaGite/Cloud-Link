@@ -8,7 +8,7 @@ Meet Cloud Link an Android app for backup of photos to Microsoft OneDrive and lo
 
 - App name: `Cloud Link`
 - Android package ID: `cloud.backup.securelink`
-- Current release: `2.1`
+- Current release: `1.13`
 - Package version code: `12`
 - Distribution: signed APK or Android App Bundle for Managed Google Play
 
