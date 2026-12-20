@@ -1,7 +1,8 @@
 param(
-    [Parameter(Mandatory = $true)][string]$TenantId,
-    [Parameter(Mandatory = $true)][string]$ClientId,
-    [string]$SignatureHash = "DX/Z/o61PQGJwnPFpgFKyuA0p48="
+    [Parameter(Mandatory = $true)]
+    [guid]$TenantId,
+    [string]$ClientId,
+    [string]$SignatureHash = "CLHkWmkdQbkUs86sSD6T6VwNfr4="
 )
 
 $ErrorActionPreference = "Stop"
@@ -55,43 +56,55 @@ function Invoke-Az {
 $redirectUri = "msauth://cloud.securelink.backup/$([Uri]::EscapeDataString($SignatureHash))"
 $graphScopeId = "5c28f0bf-8a70-41f1-8ab2-9032436ddb65"
 $graphAppId = "00000003-0000-0000-c000-000000000000"
-$graphContactsScopeId = Invoke-Az ad sp show --id $graphAppId --query "oauth2PermissionScopes[?value=='Contacts.ReadWrite'].id | [0]" --output tsv
 
-Invoke-Az login --tenant $TenantId --allow-no-subscriptions --use-device-code
+Invoke-Az login --tenant $TenantId.ToString() --allow-no-subscriptions --use-device-code --output none
 
 $loggedInTenant = Invoke-Az account show --query tenantId --output tsv
 if ([string]::IsNullOrWhiteSpace($loggedInTenant)) {
     throw "The logged-in tenant could not be determined."
 }
-if ($loggedInTenant.Trim() -ne $TenantId.Trim()) {
+if ($loggedInTenant.Trim() -ne $TenantId.ToString()) {
     throw "Wrong tenant: expected $TenantId, logged in to $loggedInTenant"
 }
 
-$existingApp = Invoke-Az ad app show --id $ClientId --query "{appId:appId,objectId:id,tenantId:tenant}" --output json 2>$null
-if ($LASTEXITCODE -eq 0 -and -not [string]::IsNullOrWhiteSpace($existingApp)) {
-    Invoke-Az ad app update --id $ClientId --public-client-redirect-uris $redirectUri
-    Invoke-Az ad app permission add --id $ClientId --api $graphAppId --api-permissions "$graphScopeId=Scope"
-    if (-not [string]::IsNullOrWhiteSpace($graphContactsScopeId)) {
-        Invoke-Az ad app permission add --id $ClientId --api $graphAppId --api-permissions "$graphContactsScopeId=Scope"
+$graphContactsScopeId = Invoke-Az ad sp show --id $graphAppId --query "oauth2PermissionScopes[?value=='Contacts.ReadWrite'].id | [0]" --output tsv
+if ([string]::IsNullOrWhiteSpace($graphContactsScopeId)) {
+    throw "Microsoft Graph Contacts.ReadWrite permission could not be found."
+}
+
+if (-not [string]::IsNullOrWhiteSpace($ClientId)) {
+    $existingRedirects = Invoke-Az ad app show --id $ClientId --query "publicClient.redirectUris" --output json
+    $parsedRedirects = ConvertFrom-Json -InputObject ($existingRedirects -join "`n")
+    $redirectUris = @($parsedRedirects | Where-Object { $_ })
+    if ($redirectUri -notin $redirectUris) {
+        $redirectUris += $redirectUri
+        Invoke-Az ad app update --id $ClientId --public-client-redirect-uris @redirectUris
     }
 } else {
-    $existingApp = Invoke-Az ad app create `
+    $ClientId = Invoke-Az ad app create `
         --display-name "Cloud Link" `
         --sign-in-audience AzureADMyOrg `
         --is-fallback-public-client true `
         --public-client-redirect-uris $redirectUri `
-        --query "{appId:appId,objectId:id,tenantId:tenant}" `
-        --output json
+        --query appId `
+        --output tsv
+    if ([string]::IsNullOrWhiteSpace($ClientId)) {
+        throw "The new application's client ID could not be determined."
+    }
+    Write-Host "Created application with Client ID: $ClientId"
+    Invoke-Az ad sp create --id $ClientId --output none
 }
+
+Invoke-Az ad app permission add --id $ClientId --api $graphAppId --api-permissions "$graphScopeId=Scope" "$graphContactsScopeId=Scope"
 
 try {
     Invoke-Az ad app permission grant --id $ClientId --api $graphAppId --scope "Files.ReadWrite Contacts.ReadWrite"
 } catch {
-    Write-Warning "Tenant-wide consent requires a tenant administrator. Sign in as an Application Administrator, Cloud Application Administrator, or Global Administrator and run this script again."
+    Write-Warning "Could not grant consent. An administrator may need to grant consent in Microsoft Entra."
 }
 
 Write-Host "Tenant ID: $TenantId"
 Write-Host "Client ID: $ClientId"
 Write-Host "Redirect URI: $redirectUri"
 Write-Host ""
-Write-Host "Trage die IDs in gradle.properties und app/src/main/res/raw/msal_config.json ein."
+Write-Host "Configure tenant_id and client_id in the app's managed configuration."

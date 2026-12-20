@@ -33,11 +33,14 @@ The app has no separate Contacts or Photos screen. It starts with Entra sign-in 
 
 ## Entra registration
 
-To register the app in Entra run:
+The registration script uses the Azure CLI. Supply the target Entra tenant ID to create a new app registration:
 
 ```powershell
-.\scripts\register-entra-app.ps1
+.\scripts\register-entra-app.ps1 -TenantId "<tenant-guid>"
 ```
+
+To update an existing registration instead, also supply `-ClientId "<application-id>"`.
+Configure the resulting tenant and client IDs through Android managed configuration. The Android app itself does not require the Azure CLI.
 
 Default Android redirect configuration:
 
