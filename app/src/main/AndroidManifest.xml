@@ -35,7 +35,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data
                     android:scheme="msauth"
-                    android:host="cloud.backup.securelink" />
+                    android:host="cloud.securelink.backup" />
             </intent-filter>
         </activity>
 

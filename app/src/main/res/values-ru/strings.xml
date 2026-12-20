@@ -12,9 +12,15 @@
     <string name="syncing">Синхронизация...</string>
     <string name="sync_success">Синхронизация успешно завершена</string>
     <string name="sync_error">Синхронизация завершилась с ошибками</string>
+    <string name="sync_nothing_to_upload">Все фотографии уже синхронизированы. Нет данных для загрузки.</string>
+    <string name="sync_contacts_nothing_to_upload">Все контакты уже синхронизированы. Нет данных для загрузки.</string>
     <string name="configuration_missing">Tenant ID и Client ID должны быть настроены через MDM</string>
     <string name="signing_in">Выполняется вход...</string>
     <string name="sign_in_failed">Не удалось войти</string>
     <string name="unknown_error">Неизвестная ошибка</string>
+    <string name="sign_in_cancelled">Вход отменён</string>
     <string name="backup_title">Резервное копирование</string>
+    <string name="sync_count_created">создано</string>
+    <string name="sync_count_already_synced">уже синхронизировано</string>
+    <string name="sync_count_failed">ошибок</string>
 </resources>

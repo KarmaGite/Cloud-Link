@@ -12,9 +12,15 @@
     <string name="syncing">جارٍ المزامنة...</string>
     <string name="sync_success">اكتملت المزامنة بنجاح</string>
     <string name="sync_error">انتهت المزامنة مع وجود أخطاء</string>
+    <string name="sync_nothing_to_upload">جميع الصور متزامنة بالفعل. لا يوجد شيء للرفع.</string>
+    <string name="sync_contacts_nothing_to_upload">جميع جهات الاتصال متزامنة بالفعل. لا يوجد شيء للرفع.</string>
     <string name="configuration_missing">يجب إعداد Tenant ID و Client ID بواسطة MDM</string>
     <string name="signing_in">جارٍ تسجيل الدخول...</string>
     <string name="sign_in_failed">فشل تسجيل الدخول</string>
     <string name="unknown_error">خطأ غير معروف</string>
+    <string name="sign_in_cancelled">تم إلغاء تسجيل الدخول</string>
     <string name="backup_title">النسخ الاحتياطي</string>
+    <string name="sync_count_created">تم إنشاؤها</string>
+    <string name="sync_count_already_synced">تمت مزامنتها بالفعل</string>
+    <string name="sync_count_failed">فشلت</string>
 </resources>

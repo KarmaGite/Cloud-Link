@@ -12,9 +12,15 @@
     <string name="syncing">同期中...</string>
     <string name="sync_success">同期が正常に完了しました</string>
     <string name="sync_error">同期中にエラーが発生しました</string>
+    <string name="sync_nothing_to_upload">すべての写真は同期済みです。アップロードする内容はありません。</string>
+    <string name="sync_contacts_nothing_to_upload">すべての連絡先は同期済みです。アップロードする内容はありません。</string>
     <string name="configuration_missing">Tenant IDとClient IDをMDMで設定してください</string>
     <string name="signing_in">サインイン中...</string>
     <string name="sign_in_failed">サインインに失敗しました</string>
     <string name="unknown_error">不明なエラー</string>
+    <string name="sign_in_cancelled">サインインがキャンセルされました</string>
     <string name="backup_title">バックアップ</string>
+    <string name="sync_count_created">新規作成</string>
+    <string name="sync_count_already_synced">同期済み</string>
+    <string name="sync_count_failed">失敗</string>
 </resources>

@@ -12,9 +12,15 @@
     <string name="syncing">Sincronizzazione...</string>
     <string name="sync_success">Sincronizzazione completata correttamente</string>
     <string name="sync_error">La sincronizzazione è terminata con errori</string>
+    <string name="sync_nothing_to_upload">Tutte le foto sono già sincronizzate. Nulla da caricare.</string>
+    <string name="sync_contacts_nothing_to_upload">Tutti i contatti sono già sincronizzati. Nulla da caricare.</string>
     <string name="configuration_missing">Tenant ID e Client ID devono essere configurati tramite MDM</string>
     <string name="signing_in">Accesso in corso...</string>
     <string name="sign_in_failed">Accesso non riuscito</string>
     <string name="unknown_error">Errore sconosciuto</string>
+    <string name="sign_in_cancelled">Accesso annullato</string>
     <string name="backup_title">Backup</string>
+    <string name="sync_count_created">creati</string>
+    <string name="sync_count_already_synced">già sincronizzati</string>
+    <string name="sync_count_failed">non riusciti</string>
 </resources>

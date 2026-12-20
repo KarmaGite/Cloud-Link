@@ -12,9 +12,15 @@
     <string name="syncing">正在同步...</string>
     <string name="sync_success">同步已成功完成</string>
     <string name="sync_error">同步完成但出现错误</string>
+    <string name="sync_nothing_to_upload">所有照片均已同步。没有需要上传的内容。</string>
+    <string name="sync_contacts_nothing_to_upload">所有联系人均已同步。没有需要上传的内容。</string>
     <string name="configuration_missing">Tenant ID 和 Client ID 必须通过 MDM 配置</string>
     <string name="signing_in">正在登录...</string>
     <string name="sign_in_failed">登录失败</string>
     <string name="unknown_error">未知错误</string>
+    <string name="sign_in_cancelled">已取消登录</string>
     <string name="backup_title">备份</string>
+    <string name="sync_count_created">已新建</string>
+    <string name="sync_count_already_synced">已同步</string>
+    <string name="sync_count_failed">失败</string>
 </resources>

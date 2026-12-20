@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "cloud.backup.securelink"
+    namespace = "cloud.securelink.backup"
     compileSdk = 35
 
     val signingProperties = Properties()
@@ -38,11 +38,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "cloud.backup.securelink"
+        applicationId = "cloud.securelink.backup"
         minSdk = 26
         targetSdk = 35
-        versionCode = 16
-        versionName = "1.13"
+        versionCode = 34
+        versionName = "1.32"
 
     }
 
@@ -75,4 +75,5 @@ dependencies {
     implementation("com.microsoft.identity.client:msal:5.8.0")
     implementation("com.squareup.okhttp3:okhttp:4.12.0")
     implementation("io.coil-kt:coil-compose:2.7.0")
+    testImplementation("junit:junit:4.13.2")
 }

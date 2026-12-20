@@ -52,7 +52,7 @@ function Invoke-Az {
     }
 }
 
-$redirectUri = "msauth://cloud.backup.securelink/$([Uri]::EscapeDataString($SignatureHash))"
+$redirectUri = "msauth://cloud.securelink.backup/$([Uri]::EscapeDataString($SignatureHash))"
 $graphScopeId = "5c28f0bf-8a70-41f1-8ab2-9032436ddb65"
 $graphAppId = "00000003-0000-0000-c000-000000000000"
 $graphContactsScopeId = Invoke-Az ad sp show --id $graphAppId --query "oauth2PermissionScopes[?value=='Contacts.ReadWrite'].id | [0]" --output tsv

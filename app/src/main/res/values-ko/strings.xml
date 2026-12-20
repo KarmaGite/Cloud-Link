@@ -12,9 +12,15 @@
     <string name="syncing">동기화 중...</string>
     <string name="sync_success">동기화가 성공적으로 완료되었습니다</string>
     <string name="sync_error">동기화 중 오류가 발생했습니다</string>
+    <string name="sync_nothing_to_upload">모든 사진이 이미 동기화되었습니다. 업로드할 항목이 없습니다.</string>
+    <string name="sync_contacts_nothing_to_upload">모든 연락처가 이미 동기화되었습니다. 업로드할 항목이 없습니다.</string>
     <string name="configuration_missing">Tenant ID와 Client ID는 MDM에서 설정해야 합니다</string>
     <string name="signing_in">로그인 중...</string>
     <string name="sign_in_failed">로그인 실패</string>
     <string name="unknown_error">알 수 없는 오류</string>
+    <string name="sign_in_cancelled">로그인이 취소되었습니다</string>
     <string name="backup_title">백업</string>
+    <string name="sync_count_created">생성됨</string>
+    <string name="sync_count_already_synced">이미 동기화됨</string>
+    <string name="sync_count_failed">실패함</string>
 </resources>

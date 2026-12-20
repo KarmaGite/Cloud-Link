@@ -1,6 +1,6 @@
 package de.eli.bildercloudsave
 
-import cloud.backup.securelink.R
+import cloud.securelink.backup.R
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
@@ -378,7 +378,7 @@ fun BackupTab(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
-                text = "Auto-upload local contacts",
+                text = "Upload local contacts",
                 modifier = Modifier.weight(1f)
             )
             Switch(
@@ -391,7 +391,7 @@ fun BackupTab(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Text(
-                text = "Auto-upload new photos",
+                text = "Upload local photos",
                 modifier = Modifier.weight(1f)
             )
             Switch(

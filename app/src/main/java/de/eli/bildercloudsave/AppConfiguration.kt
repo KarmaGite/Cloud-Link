@@ -10,7 +10,8 @@ data class AppConfiguration(
     val photoBackup: Boolean,
     val contactBackup: Boolean,
     val photoManaged: Boolean,
-    val contactManaged: Boolean
+    val contactManaged: Boolean,
+    val allowUserOverride: Boolean
 ) {
     val isComplete: Boolean
         get() = tenantId.isNotBlank() && clientId.isNotBlank()
@@ -40,6 +41,7 @@ object AppConfigurationManager {
         )
             ?.coerceAtLeast(15) ?: 15
         val prefs = context.getSharedPreferences("backup", Context.MODE_PRIVATE)
+        val allowUserOverride = restrictions?.getBoolean("allow_user_override", false) == true
         val photoManaged = restrictions?.containsKey("auto_upload_photos") == true ||
             restrictions?.containsKey("autoUploadPhotos") == true ||
             restrictions?.containsKey("photoBackup") == true ||
@@ -77,7 +79,8 @@ object AppConfigurationManager {
             photoBackup = photoBackup,
             contactBackup = contactBackup,
             photoManaged = photoManaged,
-            contactManaged = contactManaged
+            contactManaged = contactManaged,
+            allowUserOverride = allowUserOverride
         )
     }
 }

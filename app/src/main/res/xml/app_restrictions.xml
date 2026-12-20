@@ -33,4 +33,10 @@
         android:restrictionType="bool"
         android:defaultValue="false"
         android:description="@string/restriction_auto_photos_description" />
+    <restriction
+        android:key="allow_user_override"
+        android:title="@string/restriction_allow_override_title"
+        android:restrictionType="bool"
+        android:defaultValue="false"
+        android:description="@string/restriction_allow_override_description" />
 </restrictions>
