@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cloud Link</string>
+    <string name="status_checking">Проверка входа...</string>
+    <string name="status_signed_out">Вход не выполнен</string>
+    <string name="status_signed_in">Вход выполнен</string>
+    <string name="status_sync_started">Синхронизация запущена</string>
+    <string name="action_sign_in">Войти через Microsoft Entra</string>
+    <string name="action_sync_now">Синхронизировать сейчас</string>
+    <string name="photo_backup">Резервное копирование фото</string>
+    <string name="contact_backup">Резервное копирование контактов</string>
+    <string name="syncing">Синхронизация...</string>
+    <string name="sync_success">Синхронизация успешно завершена</string>
+    <string name="sync_error">Синхронизация завершилась с ошибками</string>
+    <string name="configuration_missing">Tenant ID и Client ID должны быть настроены через MDM</string>
+    <string name="signing_in">Выполняется вход...</string>
+    <string name="sign_in_failed">Не удалось войти</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
+    <string name="backup_title">Резервное копирование</string>
+</resources>

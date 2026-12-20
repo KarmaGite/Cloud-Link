@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cloud Link</string>
+    <string name="status_checking">正在检查登录状态...</string>
+    <string name="status_signed_out">未登录</string>
+    <string name="status_signed_in">已登录</string>
+    <string name="status_sync_started">同步已开始</string>
+    <string name="action_sign_in">使用 Microsoft Entra 登录</string>
+    <string name="action_sync_now">立即同步</string>
+    <string name="photo_backup">照片备份</string>
+    <string name="contact_backup">联系人备份</string>
+    <string name="syncing">正在同步...</string>
+    <string name="sync_success">同步已成功完成</string>
+    <string name="sync_error">同步完成但出现错误</string>
+    <string name="configuration_missing">Tenant ID 和 Client ID 必须通过 MDM 配置</string>
+    <string name="signing_in">正在登录...</string>
+    <string name="sign_in_failed">登录失败</string>
+    <string name="unknown_error">未知错误</string>
+    <string name="backup_title">备份</string>
+</resources>

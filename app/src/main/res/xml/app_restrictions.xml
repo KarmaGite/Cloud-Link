@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<restrictions xmlns:android="http://schemas.android.com/apk/res/android">
+    <restriction
+        android:key="tenant_id"
+        android:title="@string/restriction_tenant_title"
+        android:restrictionType="string"
+        android:description="@string/restriction_tenant_description" />
+    <restriction
+        android:key="client_id"
+        android:title="@string/restriction_client_title"
+        android:restrictionType="string"
+        android:description="@string/restriction_client_description" />
+    <restriction
+        android:key="folder_uris"
+        android:title="@string/restriction_folders_title"
+        android:restrictionType="string"
+        android:description="@string/restriction_folders_description" />
+    <restriction
+        android:key="sync_interval_minutes"
+        android:title="@string/restriction_interval_title"
+        android:restrictionType="integer"
+        android:defaultValue="15"
+        android:description="@string/restriction_interval_description" />
+    <restriction
+        android:key="auto_upload_contacts"
+        android:title="@string/restriction_auto_contacts_title"
+        android:restrictionType="bool"
+        android:defaultValue="false"
+        android:description="@string/restriction_auto_contacts_description" />
+    <restriction
+        android:key="auto_upload_photos"
+        android:title="@string/restriction_auto_photos_title"
+        android:restrictionType="bool"
+        android:defaultValue="false"
+        android:description="@string/restriction_auto_photos_description" />
+</restrictions>

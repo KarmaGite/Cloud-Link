@@ -1,0 +1,17 @@
+{
+  "client_id": "CLIENT_ID_PLACEHOLDER",
+  "authorization_user_agent": "DEFAULT",
+  "redirect_uri": "msauth://cloud.backup.securelink/PLACEHOLDER_SIGNATURE_HASH",
+  "broker_redirect_uri_registered": true,
+  "account_mode": "SINGLE",
+  "authorities": [
+    {
+      "type": "AAD",
+      "default": true,
+      "audience": {
+        "type": "AzureADMyOrg",
+        "tenant_id": "common"
+      }
+    }
+  ]
+}

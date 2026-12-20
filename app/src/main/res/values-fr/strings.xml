@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cloud Link</string>
+    <string name="status_checking">Vérification de la connexion...</string>
+    <string name="status_signed_out">Non connecté</string>
+    <string name="status_signed_in">Connecté</string>
+    <string name="status_sync_started">Synchronisation démarrée</string>
+    <string name="action_sign_in">Se connecter avec Microsoft Entra</string>
+    <string name="action_sync_now">Synchroniser maintenant</string>
+    <string name="photo_backup">Sauvegarde des photos</string>
+    <string name="contact_backup">Sauvegarde des contacts</string>
+    <string name="syncing">Synchronisation...</string>
+    <string name="sync_success">Synchronisation terminée avec succès</string>
+    <string name="sync_error">La synchronisation a terminé avec des erreurs</string>
+    <string name="configuration_missing">Tenant ID et Client ID doivent être configurés par MDM</string>
+    <string name="signing_in">Connexion en cours...</string>
+    <string name="sign_in_failed">Échec de la connexion</string>
+    <string name="unknown_error">Erreur inconnue</string>
+    <string name="backup_title">Sauvegarde</string>
+</resources>
