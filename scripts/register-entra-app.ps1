@@ -76,7 +76,7 @@ if ($LASTEXITCODE -eq 0 -and -not [string]::IsNullOrWhiteSpace($existingApp)) {
     }
 } else {
     $existingApp = Invoke-Az ad app create `
-        --display-name "Secure Cloud Backup" `
+        --display-name "Cloud Link" `
         --sign-in-audience AzureADMyOrg `
         --is-fallback-public-client true `
         --public-client-redirect-uris $redirectUri `
