@@ -4,7 +4,7 @@
 
 Have you ever had the problem of not telling your users to use only the OneDrive and Outlook apps? And now you’re faced with the problem of having to migrate the data manually when they get a new device, or of the data being lost if the device breaks or the user loses their Device.
 
-Meet Cloud Link, an Android app for backing up photos to Microsoft OneDrive and local phone contacts to Microsoft Outlook.
+Meet Cloud Link, an MDM controllable Android app for backing up photos to Microsoft OneDrive and local phone contacts to Microsoft Outlook.
 
 ## Current package
 
